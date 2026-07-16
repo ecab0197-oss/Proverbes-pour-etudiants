@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Citations pour étudiants</title>
+    <!-- ===== BANDE SUPÉRIEURE FIXED ===== -->
+<header class="top-bar">
+    <h1>📖 <span>Proverbes</span> & <span>Citations</span> pour étudiants</h1>
+    <div class="subtitle">✧ Inspiration & Motivation au quotidien ✧</div>
+</header>
+    <style>
+        /* ===== BANDE SUPÉRIEURE FIXED ===== */
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    background: rgba(15, 12, 41, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 16px 30px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.top-bar h1 {
+    color: #f0f0ff;
+    font-weight: 300;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.top-bar h1 span {
+    color: #ffd966;
+    font-weight: 400;
+}
+
+.top-bar .subtitle {
+    color: #8899bb;
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-top: 2px;
+}
+/* ===== FOOTER ===== */
+.footer {
+    margin-top: 40px;
+    width: 100%;
+    max-width: 750px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 215, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.footer:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 215, 0, 0.15);
+}
+
+.footer p {
+    color: #8899bb;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    line-height: 1.6;
+}
+
+.footer p strong {
+    color: #ffd966;
+    font-weight: 400;
+}
+
+.footer p a {
+    color: #b7b7e0;
+    text-decoration: none;
+    border-bottom: 1px dotted rgba(255, 215, 0, 0.2);
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.footer p a:hover {
+    color: #ffd966;
+    border-color: #ffd966;
+}
+
+.footer .heart {
+    color: #ff6b6b;
+    display: inline-block;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* Supprimer le padding-bottom du body */
+body {
+    padding-top: 80px;
+    padding-bottom: 20px;
+}        /* ========== STYLES ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(145deg, #0f0c29, #302b63, #24243e);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            transition: background 0.5s ease;
+        }
+
+        /* Carte principale */
+        .card {
+        margin-top : 150px;
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 40px;
+            padding: 60px 50px;
+            max-width: 750px;
+            width: 100%;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: scale(1.01);
+            box-shadow: 0 40px 60px rgba(0, 0, 0, 0.8);
+        }
+
+        /* Badge */
+        .badge {
+            display: inline-block;
+            background: rgba(255, 215, 0, 0.18);
+            color: #ffd966;
+            padding: 8px 22px;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            margin-bottom: 30px;
+        }
+
+        /* Citation */
+        blockquote {
+            font-size: 2.3rem;
+            line-height: 1.5;
+            color: #f0f0ff;
+            font-weight: 300;
+            quotes: "“" "”" "‘" "’";
+            margin-bottom: 25px;
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        blockquote::before {
+            content: "“";
+            font-size: 4rem;
+            color: #ffd966;
+            opacity: 0.5;
+            margin-right: 8px;
+        }
+
+        blockquote::after {
+            content: "”";
+            font-size: 4rem;
+            color: #ffd966;
+            opacity: 0.5;
+            margin-left: 8px;
+        }
+
+        .auteur {
+            font-size: 1.2rem;
+            color: #b7b7e0;
+            font-weight: 300;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+
+        .auteur::before {
+            content: "— ";
+            color: #ffd966;
+        }
+
+        /* Boutons */
+        .btn-group {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            border-radius: 60px;
+            border: none;
+            background: rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: rgba(255, 215, 0, 0.2);
+            color: #ffd966;
+            transform: translateY(-2px);
+            border-color: rgba(255, 215, 0, 0.3);
+        }
+
+        .btn-primary {
+            background: #ffd966;
+            color: #1a1a2e;
+            font-weight: 600;
+        }
+
+        .btn-primary:hover {
+            background: #f5c542;
+            color: #1a1a2e;
+        }
+
+        .btn-danger {
+            background: rgba(220, 50, 50, 0.3);
+            border-color: rgba(220, 50, 50, 0.2);
+        }
+
+        .btn-danger:hover {
+            background: rgba(220, 50, 50, 0.5);
+            border-color: rgba(220, 50, 50, 0.4);
+        }
+
+        /* Modal (admin) */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: #1a1a2e;
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+            animation: slideUp 0.3s ease;
+        }
+
+        .modal-content h2 {
+            color: #f0f0ff;
+            font-weight: 300;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .modal-content input,
+        .modal-content textarea {
+            width: 100%;
+            padding: 14px 18px;
+            margin-bottom: 12px;
+            border-radius: 40px;
+            border: none;
+            background: #0f0f23;
+            color: white;
+            font-size: 1rem;
+            transition: 0.3s;
+            outline: 1px solid #2a3a6a;
+        }
+
+        .modal-content textarea {
+            border-radius: 20px;
+            min-height: 80px;
+            resize: vertical;
+        }
+
+        .modal-content input:focus,
+        .modal-content textarea:focus {
+            outline: 2px solid #ffd966;
+        }
+
+        .modal-content .btn {
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .modal-close {
+            position: sticky;
+            top: 0;
+            float: right;
+            background: rgba(255, 255, 255, 0.05);
+            border: none;
+            color: #8899bb;
+            font-size: 1.8rem;
+            cursor: pointer;
+            padding: 0 10px;
+            border-radius: 50%;
+            transition: 0.3s;
+        }
+
+        .modal-close:hover {
+            color: white;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Liste des phrases dans le modal */
+        .phrase-list {
+            margin-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 20px;
+        }
+
+        .phrase-item {
+            background: #0f1a2f;
+            padding: 12px 16px;
+            border-radius: 16px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .phrase-item .text {
+            color: #e0e0ff;
+            font-size: 0.95rem;
+            flex: 1;
+        }
+
+        .phrase-item .author {
+            color: #8899bb;
+            font-size: 0.85rem;
+        }
+
+        .phrase-item .delete-btn {
+            background: rgba(220, 50, 50, 0.2);
+            border: none;
+            color: #ff7b7b;
+            padding: 4px 12px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 0.85rem;
+        }
+
+        .phrase-item .delete-btn:hover {
+            background: rgba(220, 50, 50, 0.4);
+            color: white;
+        }
+
+        .empty-msg {
+            color: #667;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 550px) {
+            .card {
+                padding: 35px 20px;
+            }
+            blockquote {
+                font-size: 1.6rem;
+                min-height: 80px;
+            }
+            .modal-content {
+                padding: 25px;
+            }
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(8px);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 60px;
+            font-size: 0.95rem;
+            z-index: 2000;
+            opacity: 0;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+            pointer-events: none;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Mot de passe caché */
+        .password-field {
+            position: relative;
+        }
+        .password-field input {
+            padding-right: 50px;
+        }
+        .toggle-pwd {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #667;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========== CARTE PRINCIPALE ========== -->
+    <div class="card">
+        <div class="badge">✨ Inspiration du jour</div>
+        <blockquote id="phraseText">Chargement...</blockquote>
+        <div class="auteur" id="phraseAuteur"></div>
+
+        <div class="btn-group">
+            <button class="btn" onclick="nouvellePhrase()">↻ Nouvelle phrase</button>
+            <button class="btn btn-primary" onclick="ouvrirAdmin()">🔐 Admin</button>
+        </div>
+    </div>
+
+    <!-- ========== TOAST ========== -->
+    <div class="toast" id="toast"></div>
+
+    <!-- ========== MODAL ADMIN ========== -->
+    <div class="modal" id="adminModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="fermerAdmin()">✕</button>
+            <h2>🔐 Administration</h2>
+
+            <!-- Connexion -->
+            <div id="loginSection">
+                <div class="password-field">
+                    <input type="password" id="pwdInput" placeholder="Vous n'êtes pas autorisé." onkeydown="if(event.key==='Enter') verifierPwd()">
+                    <button class="toggle-pwd" onclick="togglePwd()">Voir</button>
+                </div>
+                <button class="btn btn-primary" onclick="verifierPwd()">Se connecter</button>
+                <p id="pwdError" style="color:#ff7b7b; margin-top:10px; text-align:center; display:none;">Mot de passe incorrect</p>
+            </div>
+
+            <!-- Dashboard (caché au départ) -->
+            <div id="dashboardSection" style="display:none;">
+                <div style="margin-bottom: 20px;">
+                    <textarea id="newPhrase" placeholder="✍️ Nouvelle phrase..." rows="2"></textarea>
+                    <input type="text" id="newAuteur" placeholder="Auteur (optionnel)">
+                    <button class="btn btn-primary" onclick="ajouterPhrase()">➕ Ajouter</button>
+                </div>
+
+                <div class="phrase-list" id="phraseList">
+                    <div class="empty-msg">Aucune phrase</div>
+                </div>
+
+                <button class="btn" onclick="fermerAdmin()" style="width:100%; margin-top:10px;">✕ Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // ===== CONFIGURATION =====
+        const ADMIN_PASSWORD = "tufèkoila-in?"; //
+
+        // ===== DONNÉES PAR DÉFAUT =====
+        const PHRASES_PAR_DEFAUT = [
+            { texte: "La vie est un défi, relève-le.", auteur: "Mère Teresa" },
+            { texte: "Soyez le changement que vous voulez voir dans le monde.", auteur: "Gandhi" },
+            { texte: "Le succès, c'est d'aller d'échec en échec sans perdre son enthousiasme.", auteur: "Winston Churchill" },
+            { texte: "La seule façon de faire du bon travail est d'aimer ce que vous faites.", auteur: "Steve Jobs" },
+            { texte: "Dans la vie, on ne trouve pas ce que l'on cherche, on trouve ce que l'on est.", auteur: "Jacques Brel" }
+        ];
+
+        // ===== INITIALISATION =====
+        function initPhrases() {
+            if (!localStorage.getItem('phrases')) {
+                localStorage.setItem('phrases', JSON.stringify(PHRASES_PAR_DEFAUT));
+            }
+        }
+
+        function getPhrases() {
+            return JSON.parse(localStorage.getItem('phrases') || '[]');
+        }
+
+        function savePhrases(phrases) {
+            localStorage.setItem('phrases', JSON.stringify(phrases));
+        }
+
+        // ===== AFFICHER UNE PHRASE ALÉATOIRE =====
+        function afficherPhrase() {
+            const phrases = getPhrases();
+            if (phrases.length === 0) {
+                document.getElementById('phraseText').textContent = "Aucune phrase pour le moment.";
+                document.getElementById('phraseAuteur').textContent = "";
+                return;
+            }
+            const index = Math.floor(Math.random() * phrases.length);
+            const p = phrases[index];
+            document.getElementById('phraseText').textContent = p.texte;
+            document.getElementById('phraseAuteur').textContent = p.auteur || '';
+        }
+
+        function nouvellePhrase() {
+            afficherPhrase();
+            showToast("✨ Nouvelle inspiration !");
+        }
+
+        // ===== TOAST =====
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            clearTimeout(toast._timer);
+            toast._timer = setTimeout(() => toast.classList.remove('show'), 2500);
+        }
+
+        // ===== ADMIN =====
+        let adminConnecte = false;
+
+        function ouvrirAdmin() {
+            document.getElementById('adminModal').classList.add('active');
+            document.getElementById('loginSection').style.display = 'block';
+            document.getElementById('dashboardSection').style.display = 'none';
+            document.getElementById('pwdError').style.display = 'none';
+            document.getElementById('pwdInput').value = '';
+            document.getElementById('pwdInput').focus();
+        }
+
+        function fermerAdmin() {
+            document.getElementById('adminModal').classList.remove('active');
+            adminConnecte = false;
+        }
+
+        function togglePwd() {
+            const inp = document.getElementById('pwdInput');
+            inp.type = inp.type === 'password' ? 'text' : 'password';
+        }
+
+        function verifierPwd() {
+            const pwd = document.getElementById('pwdInput').value;
+            if (pwd === ADMIN_PASSWORD) {
+                adminConnecte = true;
+                document.getElementById('loginSection').style.display = 'none';
+                document.getElementById('dashboardSection').style.display = 'block';
+                document.getElementById('pwdError').style.display = 'none';
+                afficherListePhrases();
+                showToast("✅ Connecté avec succès !");
+            } else {
+                document.getElementById('pwdError').style.display = 'block';
+                document.getElementById('pwdInput').value = '';
+                document.getElementById('pwdInput').focus();
+            }
+        }
+
+        // ===== GESTION DES PHRASES (Dashboard) =====
+        function afficherListePhrases() {
+            const phrases = getPhrases();
+            const container = document.getElementById('phraseList');
+            if (phrases.length === 0) {
+                container.innerHTML = '<div class="empty-msg">📭 Aucune phrase enregistrée.</div>';
+                return;
+            }
+            container.innerHTML = phrases.map((p, index) => `
+                <div class="phrase-item">
+                    <span class="text">« ${p.texte} »</span>
+                    <span class="author">— ${p.auteur || 'Anonyme'}</span>
+                    <button class="delete-btn" onclick="supprimerPhrase(${index})">🗑️</button>
+                </div>
+            `).join('');
+        }
+
+        function ajouterPhrase() {
+            const texte = document.getElementById('newPhrase').value.trim();
+            const auteur = document.getElementById('newAuteur').value.trim() || 'Anonyme';
+            if (!texte) {
+                showToast("⚠️ Écris une phrase !");
+                return;
+            }
+            const phrases = getPhrases();
+            phrases.push({ texte, auteur });
+            savePhrases(phrases);
+            document.getElementById('newPhrase').value = '';
+            document.getElementById('newAuteur').value = '';
+            afficherListePhrases();
+            afficherPhrase(); // Met à jour la carte principale
+            showToast("✅ Phrase ajoutée !");
+        }
+
+        function supprimerPhrase(index) {
+            if (!confirm('Supprimer cette phrase ?')) return;
+            const phrases = getPhrases();
+            phrases.splice(index, 1);
+            savePhrases(phrases);
+            afficherListePhrases();
+            afficherPhrase();
+            showToast("🗑️ Phrase supprimée");
+        }
+
+        // ===== RACCOURCI CLAVIER =====
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                if (document.getElementById('adminModal').classList.contains('active')) {
+                    fermerAdmin();
+                }
+            }
+        });
+
+        // ===== DÉMARRAGE =====
+        initPhrases();
+        afficherPhrase();
+
+        // Rafraîchir automatiquement toutes les heures (optionnel)
+        // setInterval(afficherPhrase, 3600000);
+    </script>
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <p>
+        <span class="heart">❤</span>
+        Ce projet vous est fourni par <strong>YOSSI Ange</strong> —
+        Pour toutes vos questions, contactez-moi :
+        <a href="mailto:yva3138@gmail.com">yva3138@gmail.com</a>
+        <span class="heart">❤</span>
+    </p>
+</footer>
+</body>
+</html>
